@@ -1,0 +1,47 @@
+\documentclass{wlwgzjsexp}
+
+% 封面信息：保留 Word 原稿中的课程、班级、教师和日期。
+\renewcommand{\reportcourse}{物联网感知与控制技术}
+\renewcommand{\reporttitle}{限位检测与振动检测实验}
+\renewcommand{\reportdepartment}{计算机科学与工程学院}
+\renewcommand{\reportclass}{}
+\renewcommand{\reportname}{}
+\renewcommand{\reportstudentid}{}
+\renewcommand{\reportteacher}{}
+\renewcommand{\reportdate}{}
+% 原稿页眉与封面课程名称不同，分别保留，可按课程要求修改。
+\renewcommand{\reportheadercourse}{物联网感知技术与应用}
+
+\begin{document}
+
+\makecover
+\cqutBeginReportBody
+
+\section{传感原理分析}
+
+\subsection{槽型光耦工作原理分析}
+% 在此填写原理分析；填写后可缩小或删除下面的留白。
+\answerspace{5.5cm}
+
+\subsection{振动传感器工作原理分析}
+% 在此填写原理分析。
+
+\clearpage
+\section{简单感知应用实验}
+
+\subsection{基于槽型光耦的窗帘位置检测}
+应用如下所示槽型光耦，检测电动窗帘的位置。与同组成员用至少两个槽型光耦分别检测出窗帘的四个状态：最左边、最右边、中间状态、状态错误（错误的传感数据，如同时在左右两边），通过串口分别输出“Left”、“Right”、“Middle”、“Error”文字说明。首先说明槽型光耦的安装方案，然后说明定位原理与算法。
+
+\begin{center}
+  % 原始图片右侧有约 27.135% 的空白；与 Word 的裁切范围一致。
+  % 仅在排版时裁切，assets 中保留完整原图。
+  \includegraphics[width=6.26cm,trim=0 0 264.57bp 0,clip]{assets/slot-optocoupler.png}
+\end{center}
+% 在此填写安装方案、定位原理与算法。
+\answerspace{2.0cm}
+
+\subsection{振动检测实验}
+应用振动传感器感知外界的振动情况，并通过串口输出当前是否存在振动。注意振动是频率信号，不能仅仅通过电平进行振动判断。
+% 在此填写检测方法、程序及实验结果。
+
+\end{document}

@@ -2,53 +2,19 @@
     "version": 3,
     "configurePresets": [
         {
-            "name": "default",
-            "hidden": true,
+            "name": "Release",
             "generator": "Unix Makefiles",
             "binaryDir": "${sourceDir}/build/platform/${presetName}",
-            "toolchainFile": "${sourceDir}/stm32f1-spl-platform/cmake/toolchains/gcc.cmake"
-        },
-        {
-            "name": "Debug",
-            "inherits": "default",
-            "cacheVariables": {
-                "CMAKE_BUILD_TYPE": "Debug"
-            }
-        },
-        {
-            "name": "Release",
-            "inherits": "default",
+            "toolchainFile": "${sourceDir}/stm32f1-spl-platform/cmake/toolchains/gcc.cmake",
             "cacheVariables": {
                 "CMAKE_BUILD_TYPE": "Release"
             }
-        },
-        {
-            "name": "docker-Debug",
-            "inherits": "Debug",
-            "binaryDir": "${sourceDir}/build/docker/Debug"
-        },
-        {
-            "name": "docker-Release",
-            "inherits": "Release",
-            "binaryDir": "${sourceDir}/build/docker/Release"
         }
     ],
     "buildPresets": [
         {
-            "name": "Debug",
-            "configurePreset": "Debug"
-        },
-        {
             "name": "Release",
             "configurePreset": "Release"
-        },
-        {
-            "name": "docker-Debug",
-            "configurePreset": "docker-Debug"
-        },
-        {
-            "name": "docker-Release",
-            "configurePreset": "docker-Release"
         }
     ]
 }

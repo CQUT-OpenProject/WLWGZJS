@@ -3,7 +3,7 @@
     "configurePresets": [
         {
             "name": "Release",
-            "generator": "Unix Makefiles",
+            "generator": "Ninja",
             "binaryDir": "${sourceDir}/build/platform/${presetName}",
             "toolchainFile": "${sourceDir}/stm32f1-spl-platform/cmake/toolchains/gcc.cmake",
             "cacheVariables": {

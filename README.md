@@ -46,4 +46,4 @@ openocd -f stm32f1-spl-platform/tools/openocd/stlink.cfg -c "program build/platf
 
 ## 报告模板
 
-`EXP/report(template)/` 提供 LaTeX 实验报告模板，可在该目录运行 `tectonic template.tex` 编译，也可配合自带的 `.latexmkrc` 用 `latexmk` 调用 `xelatex` 编译。
+`EXP/report(template)/` 提供 LaTeX 实验报告模板，可在该目录运行 `tectonic template.tex` 编译。
